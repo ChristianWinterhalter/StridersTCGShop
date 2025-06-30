@@ -14,4 +14,13 @@ Rails.application.routes.draw do
 
   # ADD CRUD Routes
   resources :products
+
+  # get "products", to: "products#index", as: :products_index
+  # get "products/new", to: "products#new", as: :new_product
+  # post "products", to: "products#create", as: :create_product
+  # get "products/:id", to: "products#show", as: :product
+  # get "products/:id/edit", to: "products#edit", as: :edit_product
+  # patch "products/:id", to: "products#update", as: :update_product
+  # put "products/:id", to: "products#update", as: :put_product
+  # delete "products/:id", to: "products#destroy", as: :destroy_product
 end
